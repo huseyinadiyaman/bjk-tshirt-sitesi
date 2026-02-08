@@ -1,0 +1,34 @@
+.product-details {
+    margin: 5em;
+    margin-top: 2em;
+}
+.product-title {
+    margin: 10px;
+}
+
+.product-category {
+    margin: 10px;
+}
+
+.product-image {
+    margin: 10px;
+    width: 40rem;
+    max-height: 20rem;
+    object-fit: cover;
+}
+
+.product-description {
+    margin: 10px;
+    font-size: 1em;
+    max-width: 70%;
+}
+
+.product-price {
+    margin: 10px;
+    font-size: 2em;
+}
+
+.product-buy-button {
+    margin: 10px;
+    font-size: 2em;
+}

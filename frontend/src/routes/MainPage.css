@@ -1,0 +1,29 @@
+.cards-container {
+    margin: 2em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em 1em;
+}
+
+.cards-container .card {
+    width: 18rem;
+    min-width: 18rem;
+}
+
+.cards-container .card-image {
+    width: 18rem;
+    height: 18rem;
+    object-fit: cover;
+}
+
+.cards-container a {
+    font-style: normal;
+    text-decoration: none;
+}
+
+.pagination-bar-container {
+    width: 100%;
+    position: fixed;
+    bottom: 10px;
+
+}

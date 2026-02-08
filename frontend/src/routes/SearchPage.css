@@ -1,0 +1,63 @@
+
+.cards-container {
+    margin: 2em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1em 1em;
+}
+
+.cards-container .card {
+    width: 18rem;
+    min-width: 18rem;
+}
+
+.cards-container .card-image {
+    width: 18rem;
+    height: 9rem;
+    object-fit: cover;
+}
+
+.cards-container a {
+    font-style: normal;
+    text-decoration: none;
+}
+
+.search-bar-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.search-bar {
+    display: flex;
+    min-width: 80%;
+
+    padding: 1em;
+
+    justify-content: space-evenly;
+}
+
+.search-bar-select {
+    width: 30%;
+    padding: 3px;
+}
+
+.search-bar-form {
+    width: 60%;
+    padding: 3px;
+}
+
+.search-bar-button {
+    min-width: 10%;
+    padding: 3px;
+}
+
+.pagination-bar-container {
+    min-width: 100%;
+    justify-content: center;
+}
+
+.pagination-bar-container ul {
+    min-width: 100%;
+    justify-content: center;
+}
